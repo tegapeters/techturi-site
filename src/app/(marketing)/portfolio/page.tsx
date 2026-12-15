@@ -64,6 +64,17 @@ const PROJECTS = [
     featured: false,
     href: "https://www.heop23.com",
   },
+  {
+    id: "06",
+    title: "Dockt",
+    type: "AI Paralegal SaaS · Multi-tenant",
+    stack: ["Python", "FastAPI", "React", "Claude API", "PostgreSQL", "Dropbox OAuth"],
+    desc: "AI paralegal for personal injury firms: reads every new court filing the moment it lands, tells a signed order apart from an unsigned draft, and pushes real deadlines straight to the firm's calendar — catching the missed-trial-date risk no single person can reliably watch across hundreds of open cases. Try the live extraction demo, no signup required.",
+    status: "DEMO",
+    year: "2026",
+    featured: false,
+    href: "https://dockt-tegaomegas-projects.vercel.app",
+  },
 ];
 
 const statusColor = (s: string) => {
