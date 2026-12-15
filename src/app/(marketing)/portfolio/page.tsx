@@ -29,7 +29,7 @@ const PROJECTS = [
     status: "DEMO",
     year: "2026",
     featured: false,
-    href: "https://dockt-tegaomegas-projects.vercel.app",
+    href: "https://getcaseward.com",
   },
   {
     id: "03",
