@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Custom websites built to last. Annual Wix plans or permanent HTML/React builds — hosting, maintenance, and support under the Techturi umbrella.",
+  description: "Custom-built systems for businesses running real workflows — not another template. Full source code, 5 years of support. Simpler Wix annual plans also available.",
 };
 
 const WIX_TIERS = [
@@ -148,29 +148,104 @@ export default function ServicesPage() {
           <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 32px" }}>
             <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 32, display: "flex", alignItems: "center", gap: 12 }}>
               <span style={{ width: 24, height: 1, background: "var(--accent)", display: "inline-block" }} />
-              // 02 PATHS · 5YR MAINTENANCE
+              // CUSTOM SYSTEMS · 5YR SUPPORT
             </div>
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 32 }}>
-              Websites built<br />
-              <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>to outlast trends.</em>
+              Real systems for<br />
+              <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>businesses that outgrew templates.</em>
             </h1>
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 580, lineHeight: 1.5 }}>
-              Two ways to work with Techturi. An annual contract under the Techturi umbrella — hosting, maintenance, and support included — or a permanent custom build you own outright. Both backed by five years of coverage.
+              Full custom builds — Next.js, React, whatever the workflow actually needs — for businesses where a page builder can't keep up. You own the source code outright, with five years of support included. Need something simpler and faster to launch? Annual Wix plans are available too.
             </p>
           </div>
         </section>
 
-        {/* ── WIX TIERS ── */}
+        {/* ── CUSTOM BUILDS (lead offer) ── */}
         <section style={{ padding: "80px 0 120px", borderTop: "1px solid var(--border)" }}>
           <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 32px" }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 60, flexWrap: "wrap", gap: 24 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 24, flexWrap: "wrap", gap: 24 }}>
+              <h2 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 48, fontWeight: 400, lineHeight: 1, letterSpacing: "-0.03em" }}>
+                Custom <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Builds</em>
+              </h2>
+              <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", letterSpacing: "0.1em" }}>
+                // YOU OWN IT FOREVER
+              </div>
+            </div>
+            <p style={{ fontSize: 16, color: "var(--dim)", maxWidth: 640, lineHeight: 1.6, marginBottom: 60 }}>
+              Not a template with your logo on it — a real system built around how your business actually operates: custom integrations, internal tools, workflows that save hours, not just a page that looks nice. This is the default for anything beyond a simple brochure site.
+            </p>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }} className="custom-grid">
+              {/* Price box */}
+              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
+                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 12 }}>
+                  Starting at
+                </div>
+                <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 72, fontWeight: 400, letterSpacing: "-0.04em", lineHeight: 1, marginBottom: 8, color: "var(--foreground)" }}>
+                  $4,500
+                </div>
+                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, color: "var(--dim)", marginBottom: 40 }}>
+                  Quote-based. Final price depends on scope.
+                </div>
+                <ul style={{ listStyle: "none", marginBottom: 40 }}>
+                  {[
+                    "Next.js, React, or pure HTML/CSS",
+                    "Hosted on Vercel or your choice",
+                    "Full source code — it's yours",
+                    "5 years of maintenance included",
+                    "Custom integrations available",
+                    "FREE iOS app included ✦",
+                    "Android app available as add-on",
+                  ].map((f) => (
+                    <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: f.startsWith("FREE") ? "var(--foreground)" : "var(--dim)", display: "flex", alignItems: "center", gap: 12, fontWeight: f.startsWith("FREE") ? 500 : 400 }}>
+                      <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>→</span>
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>
+                  Request a quote →
+                </Link>
+                <Link href="/questionnaire" style={{ display: "block", marginTop: 16, fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", textDecoration: "none" }}>
+                  Ready to plan? <span style={{ color: "var(--accent)" }}>Fill out the full website questionnaire →</span>
+                </Link>
+              </div>
+
+              {/* What to expect */}
+              <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+                {[
+                  { step: "01", title: "Discovery call", desc: "30 minutes to understand your business, goals, and timeline. Free, no obligation." },
+                  { step: "02", title: "Proposal + quote", desc: "Detailed scope, tech stack, timeline, and fixed price. No surprise invoices." },
+                  { step: "03", title: "Build & review", desc: "Weekly check-ins. You see progress throughout — not just a final reveal." },
+                  { step: "04", title: "Launch + 5yr support", desc: "We deploy, handle DNS, and stay on for 5 years of maintenance. One point of contact." },
+                ].map((s) => (
+                  <div key={s.step} style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "24px 28px", display: "flex", gap: 20, alignItems: "flex-start" }}>
+                    <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, color: "var(--accent)", fontWeight: 600, minWidth: 28 }}>{s.step}</div>
+                    <div>
+                      <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 20, fontWeight: 500, marginBottom: 6, color: "var(--foreground)" }}>{s.title}</div>
+                      <div style={{ fontSize: 14, color: "var(--dim)", lineHeight: 1.6 }}>{s.desc}</div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ── WIX TIERS (lighter, faster option) ── */}
+        <section style={{ padding: "80px 0 120px", borderTop: "1px solid var(--border)" }}>
+          <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 32px" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 24, flexWrap: "wrap", gap: 24 }}>
               <h2 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 48, fontWeight: 400, lineHeight: 1, letterSpacing: "-0.03em" }}>
                 Wix <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Annual Plans</em>
               </h2>
               <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", letterSpacing: "0.1em" }}>
-                // HOSTING INCLUDED · ANNUAL CONTRACT
+                // SIMPLER · FASTER TO LAUNCH
               </div>
             </div>
+            <p style={{ fontSize: 16, color: "var(--dim)", maxWidth: 640, lineHeight: 1.6, marginBottom: 60 }}>
+              Just need a clean brochure site live fast, with hosting and support handled for you? This is the lighter-weight path — good for a straightforward presence, not a replacement for a custom build once you need real workflows.
+            </p>
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20 }} className="tiers-grid">
               {WIX_TIERS.map((tier) => (
@@ -251,75 +326,6 @@ export default function ServicesPage() {
               After your contract ends, monthly maintenance is available to keep your site supported under Techturi. Rate is negotiable depending on the project.{" "}
               <a href="/contact" style={{ color: "var(--accent)", textDecoration: "none" }}>Get in touch →</a>
             </p>
-          </div>
-        </section>
-
-        {/* ── CUSTOM BUILDS ── */}
-        <section style={{ padding: "80px 0 120px", borderTop: "1px solid var(--border)" }}>
-          <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 32px" }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 60, flexWrap: "wrap", gap: 24 }}>
-              <h2 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 48, fontWeight: 400, lineHeight: 1, letterSpacing: "-0.03em" }}>
-                Custom <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Builds</em>
-              </h2>
-              <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", letterSpacing: "0.1em" }}>
-                // YOU OWN IT FOREVER
-              </div>
-            </div>
-
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }} className="custom-grid">
-              {/* Price box */}
-              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
-                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 12 }}>
-                  Starting at
-                </div>
-                <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 72, fontWeight: 400, letterSpacing: "-0.04em", lineHeight: 1, marginBottom: 8, color: "var(--foreground)" }}>
-                  $4,500
-                </div>
-                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, color: "var(--dim)", marginBottom: 40 }}>
-                  Quote-based. Final price depends on scope.
-                </div>
-                <ul style={{ listStyle: "none", marginBottom: 40 }}>
-                  {[
-                    "Next.js, React, or pure HTML/CSS",
-                    "Hosted on Vercel or your choice",
-                    "Full source code — it's yours",
-                    "5 years of maintenance included",
-                    "Custom integrations available",
-                    "FREE iOS app included ✦",
-                    "Android app available as add-on",
-                  ].map((f) => (
-                    <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: f.startsWith("FREE") ? "var(--foreground)" : "var(--dim)", display: "flex", alignItems: "center", gap: 12, fontWeight: f.startsWith("FREE") ? 500 : 400 }}>
-                      <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>→</span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>
-                  Request a quote →
-                </Link>
-                <Link href="/questionnaire" style={{ display: "block", marginTop: 16, fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", textDecoration: "none" }}>
-                  Ready to plan? <span style={{ color: "var(--accent)" }}>Fill out the full website questionnaire →</span>
-                </Link>
-              </div>
-
-              {/* What to expect */}
-              <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                {[
-                  { step: "01", title: "Discovery call", desc: "30 minutes to understand your business, goals, and timeline. Free, no obligation." },
-                  { step: "02", title: "Proposal + quote", desc: "Detailed scope, tech stack, timeline, and fixed price. No surprise invoices." },
-                  { step: "03", title: "Build & review", desc: "Weekly check-ins. You see progress throughout — not just a final reveal." },
-                  { step: "04", title: "Launch + 5yr support", desc: "We deploy, handle DNS, and stay on for 5 years of maintenance. One point of contact." },
-                ].map((s) => (
-                  <div key={s.step} style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "24px 28px", display: "flex", gap: 20, alignItems: "flex-start" }}>
-                    <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, color: "var(--accent)", fontWeight: 600, minWidth: 28 }}>{s.step}</div>
-                    <div>
-                      <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 20, fontWeight: 500, marginBottom: 6, color: "var(--foreground)" }}>{s.title}</div>
-                      <div style={{ fontSize: 14, color: "var(--dim)", lineHeight: 1.6 }}>{s.desc}</div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
           </div>
         </section>
 
