@@ -95,7 +95,7 @@ export default function Footer() {
             gap: 12,
           }}
         >
-          <span>© 2026 Techturi — All rights reserved.</span>
+          <span>© 2026 Techturi. All rights reserved.</span>
           <span>MADE IN HOUSTON ●</span>
         </div>
       </div>

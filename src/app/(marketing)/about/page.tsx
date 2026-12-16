@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About — Techturi",
+  title: "About | Techturi",
   description: "OCI Data Science Professional and AI automation lead at Oracle. 12 certifications across cloud, AI, and operations. Tega Eshareturi builds websites and teaches tech for free.",
 };
 
@@ -69,7 +69,7 @@ export default function AboutPage() {
           <div style={{ maxWidth: 1400, margin: "0 auto", padding: "0 32px" }}>
             <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 32, display: "flex", alignItems: "center", gap: 12 }}>
               <span style={{ width: 24, height: 1, background: "var(--accent)", display: "inline-block" }} />
-              Houston, TX — Engineer who ships things.
+              Houston, TX · Engineer who ships things.
             </div>
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(56px,8vw,112px)", fontWeight: 400, lineHeight: 0.93, letterSpacing: "-0.04em", marginBottom: 40 }}>
               Tega<br />
@@ -78,7 +78,7 @@ export default function AboutPage() {
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 60, alignItems: "start" }} className="hero-split">
               <p style={{ fontSize: 20, color: "var(--dim)", lineHeight: 1.7, margin: 0 }}>
                 OCI Data Science Professional and AI automation lead at Oracle. Former Lockheed Martin. 12 certifications across cloud, AI, and operations.
-                I built Techturi because most of what I know came from free resources — and the right roadmap matters more than the right bootcamp.
+                I built Techturi because most of what I know came from free resources, and the right roadmap matters more than the right bootcamp.
               </p>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }} className="stats-mini">
                 {STATS.map((s) => (
@@ -217,7 +217,7 @@ export default function AboutPage() {
               <em style={{ fontStyle: "italic", color: "var(--accent)", fontWeight: 300 }}>together?</em>
             </h2>
             <p style={{ color: "var(--dim)", fontSize: 16, lineHeight: 1.7, marginBottom: 40 }}>
-              Whether it&apos;s a website, an iOS app, or just a conversation about what you&apos;re building — I&apos;m easy to reach.
+              Whether it&apos;s a website, an iOS app, or just a conversation about what you&apos;re building. I&apos;m easy to reach.
             </p>
             <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/book" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>

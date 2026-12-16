@@ -10,19 +10,19 @@ export const metadata: Metadata = {
 };
 
 const CERT_STACK = [
-  { order: 1, name: "CAPM (Certified Associate in Project Management)", provider: "PMI", cost: "Free (study) · $290 exam", duration: "2–3 months", hireable: true, note: "Hireable checkpoint. No prior experience required — just 23 contact hours of project management education. Opens project coordinator and junior PM roles. The entry point into the whole PMI ecosystem." },
+  { order: 1, name: "CAPM (Certified Associate in Project Management)", provider: "PMI", cost: "Free (study) · $290 exam", duration: "2–3 months", hireable: true, note: "Hireable checkpoint. No prior experience required, just 23 contact hours of project management education. Opens project coordinator and junior PM roles. The entry point into the whole PMI ecosystem." },
   { order: 2, name: "PMP (Project Management Professional)", provider: "PMI", cost: "$405 (member) – $675 (non-member)", duration: "3–6 months", hireable: true, note: "Hireable checkpoint. The industry-standard PM credential worldwide. Requires 36–60 months leading projects (less with a 4-year degree) plus 35 hours of PM training. Consistently shows up as a hard requirement in senior PM job postings." },
-  { order: 3, name: "PRINCE2 Foundation + Practitioner", provider: "PeopleCert / Axelos", cost: "~$695 (both levels)", duration: "4–8 weeks", hireable: false, note: "The default standard outside the US — UK, EU, and much of the Commonwealth. Process-driven rather than knowledge-area-driven like PMP. Pairs well with PMP for teams or roles spanning both markets." },
-  { order: 4, name: "PMI-ACP (Agile Certified Practitioner)", provider: "PMI", cost: "$435 (member) – $495 (non-member)", duration: "2–3 months", hireable: false, note: "Covers Scrum, Kanban, Lean, and XP rather than one framework. Most engineering and product orgs run hybrid agile/waterfall — this is the credential that signals you can run both." },
-  { order: 5, name: "CAIPM (Certified AI Program Manager)", provider: "GSDC", cost: "~$400 exam", duration: "6–8 weeks", hireable: false, note: "Emerging, 2024-era credential for managers running AI/ML and GenAI initiatives — model lifecycle, data governance, AI risk, cross-functional delivery between data science and engineering. The differentiator once you're past PMP." },
+  { order: 3, name: "PRINCE2 Foundation + Practitioner", provider: "PeopleCert / Axelos", cost: "~$695 (both levels)", duration: "4–8 weeks", hireable: false, note: "The default standard outside the US: UK, EU, and much of the Commonwealth. Process-driven rather than knowledge-area-driven like PMP. Pairs well with PMP for teams or roles spanning both markets." },
+  { order: 4, name: "PMI-ACP (Agile Certified Practitioner)", provider: "PMI", cost: "$435 (member) – $495 (non-member)", duration: "2–3 months", hireable: false, note: "Covers Scrum, Kanban, Lean, and XP rather than one framework. Most engineering and product orgs run hybrid agile/waterfall. This is the credential that signals you can run both." },
+  { order: 5, name: "CAIPM (Certified AI Program Manager)", provider: "GSDC", cost: "~$400 exam", duration: "6–8 weeks", hireable: false, note: "Emerging, 2024-era credential for managers running AI/ML and GenAI initiatives: model lifecycle, data governance, AI risk, cross-functional delivery between data science and engineering. The differentiator once you're past PMP." },
 ];
 
 const RESOURCES = [
-  { name: "PMI — Project Management Institute", url: "https://pmi.org/certifications/project-management-pmp", source: "PMI" },
-  { name: "PMI — CAPM Certification Overview", url: "https://pmi.org/certifications/certified-associate-capm", source: "PMI" },
-  { name: "Axelos / PeopleCert — PRINCE2", url: "https://peoplecert.org/prince2", source: "PeopleCert" },
+  { name: "PMI (Project Management Institute)", url: "https://pmi.org/certifications/project-management-pmp", source: "PMI" },
+  { name: "PMI: CAPM Certification Overview", url: "https://pmi.org/certifications/certified-associate-capm", source: "PMI" },
+  { name: "Axelos / PeopleCert: PRINCE2", url: "https://peoplecert.org/prince2", source: "PeopleCert" },
   { name: "Google Project Management Certificate (Free audit)", url: "https://coursera.org/professional-certificates/google-project-management", source: "Coursera" },
-  { name: "GSDC — Certified AI Project Manager (CAIPM)", url: "https://www.gsdcouncil.org", source: "GSDC" },
+  { name: "GSDC: Certified AI Project Manager (CAIPM)", url: "https://www.gsdcouncil.org", source: "GSDC" },
 ];
 
 const SALARY = [
@@ -47,7 +47,7 @@ export default function ProjectManagementPage() {
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 24 }}>
               Project<br /><em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Management.</em>
             </h1>
-            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Scope, schedule, risk, and delivery — the skill set every engineering and data team runs on. CAPM through PMP and PRINCE2, plus the AI Program Manager credential for teams shipping ML and GenAI products.</p>
+            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Scope, schedule, risk, and delivery: the skill set every engineering and data team runs on. CAPM through PMP and PRINCE2, plus the AI Program Manager credential for teams shipping ML and GenAI products.</p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[{ label: "Duration", val: "~9 months" }, { label: "Courses", val: "16" }, { label: "Projects", val: "2" }, { label: "Cert Cost", val: "~$1.9K total" }].map((s) => (
                 <div key={s.label} style={{ borderLeft: "2px solid var(--accent)", paddingLeft: 16 }}>

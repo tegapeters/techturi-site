@@ -318,7 +318,7 @@ export const QUIZZES: Record<string, TrackQuiz> = {
       },
       {
         q: "What does an AI Program Manager (CAIPM) add on top of standard PM skills?",
-        options: ["Nothing — it's identical to PMP", "Model lifecycle, data governance, and AI risk management across data science and engineering teams", "Only coding skills", "Only budget forecasting"],
+        options: ["Nothing, it's identical to PMP", "Model lifecycle, data governance, and AI risk management across data science and engineering teams", "Only coding skills", "Only budget forecasting"],
         answer: 1,
       },
       {

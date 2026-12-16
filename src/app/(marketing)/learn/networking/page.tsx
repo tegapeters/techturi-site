@@ -10,15 +10,15 @@ export const metadata: Metadata = {
 };
 
 const CERT_STACK = [
-  { order: 1, name: "Cisco Networking Academy — CCNA 1 & 2", provider: "Cisco NetAcad (Free)", cost: "Free", duration: "2–3 months", hireable: false, note: "TCP/IP, OSI model, subnetting, routing basics. Entirely free through Cisco's academy. Best structured intro to networking available." },
+  { order: 1, name: "Cisco Networking Academy: CCNA 1 & 2", provider: "Cisco NetAcad (Free)", cost: "Free", duration: "2–3 months", hireable: false, note: "TCP/IP, OSI model, subnetting, routing basics. Entirely free through Cisco's academy. Best structured intro to networking available." },
   { order: 2, name: "CompTIA Network+ (N10-009)", provider: "Professor Messer / CompTIA", cost: "Free (study) · $338 exam", duration: "2–3 months", hireable: true, note: "Hireable checkpoint. Vendor-neutral networking cert. Required or preferred in most IT and network support roles. Study free with Professor Messer." },
   { order: 3, name: "Cisco CCNA (200-301)", provider: "Cisco / Jeremy's IT Lab (free YouTube)", cost: "Free (study) · $330 exam", duration: "3–5 months", hireable: false, note: "The industry standard for networking engineers. Jeremy's IT Lab on YouTube is the best free CCNA prep available. Opens network engineer and NOC roles." },
 ];
 
 const RESOURCES = [
   { name: "Cisco Networking Academy (Free)", url: "https://netacad.com", source: "Cisco" },
-  { name: "Professor Messer — Network+", url: "https://professormesser.com/network-plus", source: "ProfessorMesser.com" },
-  { name: "Jeremy's IT Lab — CCNA (Free YouTube)", url: "https://youtube.com/@JeremysITLab", source: "YouTube" },
+  { name: "Professor Messer: Network+", url: "https://professormesser.com/network-plus", source: "ProfessorMesser.com" },
+  { name: "Jeremy's IT Lab: CCNA (Free YouTube)", url: "https://youtube.com/@JeremysITLab", source: "YouTube" },
   { name: "Subnetting Practice", url: "https://subnettingpractice.com", source: "SubnettingPractice.com" },
   { name: "Packet Tracer (Free Simulator)", url: "https://netacad.com/courses/packet-tracer", source: "Cisco" },
 ];

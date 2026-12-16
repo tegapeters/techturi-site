@@ -111,13 +111,13 @@ export default function QuizWidget({ trackId }: { trackId: string }) {
                   </div>
                 </div>
                 <p style={{ color: "var(--dim)", fontSize: 15, lineHeight: 1.7, marginBottom: 28 }}>
-                  Solid. Your <strong style={{ color: "var(--foreground)" }}>{quiz.badge}</strong> badge has been saved — visit the <a href="/learn" style={{ color: "var(--accent)", textDecoration: "none" }}>Learn Hub</a> to see all your earned badges.
+                  Solid. Your <strong style={{ color: "var(--foreground)" }}>{quiz.badge}</strong> badge has been saved. Visit the <a href="/learn" style={{ color: "var(--accent)", textDecoration: "none" }}>Learn Hub</a> to see all your earned badges.
                 </p>
               </>
             ) : (
               <>
                 <h2 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 40, fontWeight: 400, letterSpacing: "-0.02em", lineHeight: 1, marginBottom: 16 }}>
-                  {score}/5 — <em style={{ fontStyle: "italic", color: "var(--dim)", fontWeight: 300 }}>not yet.</em>
+                  {score}/5 · <em style={{ fontStyle: "italic", color: "var(--dim)", fontWeight: 300 }}>not yet.</em>
                 </h2>
                 <p style={{ color: "var(--dim)", fontSize: 15, lineHeight: 1.7, marginBottom: 28 }}>
                   You need 4 out of 5 to earn the badge. Review the roadmap above and try again.

@@ -18,11 +18,11 @@ const CERT_STACK = [
 ];
 
 const RESOURCES = [
-  { name: "Professor Messer — Security+ (Free)", url: "https://professormesser.com", source: "ProfessorMesser.com" },
-  { name: "TryHackMe — Hands-on Labs", url: "https://tryhackme.com", source: "TryHackMe" },
-  { name: "Hack The Box — CTF Practice", url: "https://hackthebox.com", source: "Hack The Box" },
+  { name: "Professor Messer: Security+ (Free)", url: "https://professormesser.com", source: "ProfessorMesser.com" },
+  { name: "TryHackMe: Hands-on Labs", url: "https://tryhackme.com", source: "TryHackMe" },
+  { name: "Hack The Box: CTF Practice", url: "https://hackthebox.com", source: "Hack The Box" },
   { name: "NIST Cybersecurity Framework", url: "https://nist.gov/cyberframework", source: "NIST.gov" },
-  { name: "ISC2 — Free CC Cert (entry)", url: "https://isc2.org/certifications/cc", source: "ISC2" },
+  { name: "ISC2: Free CC Cert (entry)", url: "https://isc2.org/certifications/cc", source: "ISC2" },
 ];
 
 const SALARY = [
@@ -47,7 +47,7 @@ export default function CybersecurityPage() {
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 24 }}>
               Cyber-<br /><em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>security.</em>
             </h1>
-            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Security+, CySA+, CEH, CISSP, CISM — in the right order. From SOC analyst to security architect. Start here if networking is already solid.</p>
+            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Security+, CySA+, CEH, CISSP, CISM, in the right order. From SOC analyst to security architect. Start here if networking is already solid.</p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[{ label: "Duration", val: "~9 months" }, { label: "Courses", val: "19" }, { label: "Projects", val: "4" }, { label: "Cert Cost", val: "~$2K total" }].map((s) => (
                 <div key={s.label} style={{ borderLeft: "2px solid var(--accent)", paddingLeft: 16 }}>

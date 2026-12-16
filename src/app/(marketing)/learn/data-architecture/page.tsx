@@ -22,7 +22,7 @@ const RESOURCES = [
   { name: "dbt Fundamentals (Free)", url: "https://courses.getdbt.com/courses/fundamentals", source: "dbt Labs" },
   { name: "Snowflake Free Trial + Docs", url: "https://snowflake.com/en/learn", source: "Snowflake" },
   { name: "Google Cloud Data Engineer Path", url: "https://cloud.google.com/learn/certification/data-engineer", source: "Google Cloud" },
-  { name: "AWS Skill Builder — Data Engineer", url: "https://skillbuilder.aws", source: "AWS" },
+  { name: "AWS Skill Builder: Data Engineer", url: "https://skillbuilder.aws", source: "AWS" },
 ];
 
 const SALARY = [
@@ -47,7 +47,7 @@ export default function DataArchitecturePage() {
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 24 }}>
               Data<br /><em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Architecture.</em>
             </h1>
-            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Cloud data platforms, data warehousing, OCI Data Management, pipeline design. For engineers who want to own the full data stack — not just query it.</p>
+            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Cloud data platforms, data warehousing, OCI Data Management, pipeline design. For engineers who want to own the full data stack, not just query it.</p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[{ label: "Duration", val: "~6 months" }, { label: "Courses", val: "22" }, { label: "Projects", val: "4" }, { label: "Cert Cost", val: "~$620 total" }].map((s) => (
                 <div key={s.label} style={{ borderLeft: "2px solid var(--accent)", paddingLeft: 16 }}>

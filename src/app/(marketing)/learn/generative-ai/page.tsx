@@ -13,17 +13,17 @@ const CERT_STACK = [
   { order: 1, name: "OCI AI Foundations Associate", provider: "Oracle MyLearn", cost: "Free (study) · ~$95 exam", duration: "4–6 weeks", hireable: false, note: "Start here. Covers ML concepts, neural networks, OCI AI services. Free prep materials from Oracle." },
   { order: 2, name: "OCI Generative AI Professional", provider: "Oracle MyLearn", cost: "Free (study) · ~$95 exam", duration: "6–8 weeks", hireable: false, note: "Core cert. LLMs, embeddings, RAG, prompt engineering, OCI GenAI Service. Built by someone who holds this." },
   { order: 3, name: "Prompt Engineering for Developers", provider: "DeepLearning.AI / Coursera", cost: "Free (audit)", duration: "2–3 weeks", hireable: false, note: "Andrew Ng + OpenAI. Practical prompt patterns, chain-of-thought, system instructions. Essential for any GenAI role." },
-  { order: 4, name: "MCP Servers & AI Agents", provider: "Anthropic Docs / LangChain / GitHub", cost: "Free", duration: "2–4 weeks", hireable: false, note: "Model Context Protocol — how modern AI agents connect to tools, APIs, and data sources. Increasingly required in GenAI engineering roles." },
+  { order: 4, name: "MCP Servers & AI Agents", provider: "Anthropic Docs / LangChain / GitHub", cost: "Free", duration: "2–4 weeks", hireable: false, note: "Model Context Protocol: how modern AI agents connect to tools, APIs, and data sources. Increasingly required in GenAI engineering roles." },
   { order: 5, name: "AWS Certified AI Practitioner", provider: "AWS Skill Builder", cost: "Free (study) · $150 exam", duration: "4–6 weeks", hireable: true, note: "Hireable checkpoint. Multi-cloud AI fluency is a differentiator. OCI + AWS together makes you significantly more hireable." },
   { order: 6, name: "2 GenAI Projects", provider: "Personal / GitHub", cost: "Free", duration: "3–5 weeks", hireable: false, note: "Build a RAG pipeline + an AI agent using MCP. Deploy both. Public repo. This is what gets you the interview." },
 ];
 
 const RESOURCES = [
-  { name: "Oracle MyLearn — OCI GenAI Pro", url: "https://mylearn.oracle.com", source: "Oracle" },
+  { name: "Oracle MyLearn: OCI GenAI Pro", url: "https://mylearn.oracle.com", source: "Oracle" },
   { name: "Prompt Engineering for Developers", url: "https://learn.deeplearning.ai/courses/chatgpt-prompt-eng", source: "DeepLearning.AI" },
   { name: "Model Context Protocol (MCP) Docs", url: "https://modelcontextprotocol.io", source: "Anthropic" },
   { name: "LangChain Docs & Tutorials", url: "https://python.langchain.com/docs", source: "LangChain" },
-  { name: "AWS Skill Builder — AI Practitioner", url: "https://skillbuilder.aws", source: "AWS" },
+  { name: "AWS Skill Builder: AI Practitioner", url: "https://skillbuilder.aws", source: "AWS" },
   { name: "Hugging Face NLP Course", url: "https://huggingface.co/learn/nlp-course", source: "Hugging Face" },
 ];
 
@@ -64,7 +64,7 @@ export default function GenerativeAIPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>AI.</em>
             </h1>
             <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 600, lineHeight: 1.7, marginBottom: 40 }}>
-              LLMs, prompt engineering, RAG pipelines, MCP servers, and AI agents. Built by someone who ships GenAI tools at Oracle. OCI GenAI Pro aligned — with the MCP layer most roadmaps skip entirely.
+              LLMs, prompt engineering, RAG pipelines, MCP servers, and AI agents. Built by someone who ships GenAI tools at Oracle. OCI GenAI Pro aligned, with the MCP layer most roadmaps skip entirely.
             </p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[
@@ -87,13 +87,13 @@ export default function GenerativeAIPage() {
           <div style={{ maxWidth: 1400, margin: "0 auto", padding: "60px 32px" }}>
             <div style={{ background: "linear-gradient(135deg, #1A1F0A 0%, #131315 100%)", border: "1px solid var(--accent-dim)", borderRadius: 8, padding: "40px 48px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 40, alignItems: "start" }} className="mcp-card">
               <div>
-                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 16 }}>◆ CORE SKILL — EVERY GENAI ROLE NOW SCREENS FOR THIS</div>
+                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 16 }}>◆ CORE SKILL · EVERY GENAI ROLE NOW SCREENS FOR THIS</div>
                 <h2 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", lineHeight: 1.1, marginBottom: 16 }}>
                   MCP Servers &<br />
                   <em style={{ fontStyle: "italic", color: "var(--accent)", fontWeight: 300 }}>AI Agents.</em>
                 </h2>
                 <p style={{ fontSize: 14, color: "var(--dim)", lineHeight: 1.7, maxWidth: 400 }}>
-                  Model Context Protocol (MCP) is how modern AI agents connect to the real world — databases, APIs, code, file systems. Introduced by Anthropic in 2024, it&apos;s already showing up in GenAI job postings. This track covers it.
+                  Model Context Protocol (MCP) is how modern AI agents connect to the real world: databases, APIs, code, file systems. Introduced by Anthropic in 2024, it&apos;s already showing up in GenAI job postings. This track covers it.
                 </p>
               </div>
               <div>

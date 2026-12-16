@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const CERT_STACK = [
-  { order: 1, name: "Google Data Analytics Certificate", provider: "Coursera / Google", cost: "Free (audit)", duration: "~6 months", hireable: false, note: "Complete this first if you haven't. Business analytics builds on data fundamentals — SQL, spreadsheets, and basic visualization." },
+  { order: 1, name: "Google Data Analytics Certificate", provider: "Coursera / Google", cost: "Free (audit)", duration: "~6 months", hireable: false, note: "Complete this first if you haven't. Business analytics builds on data fundamentals: SQL, spreadsheets, and basic visualization." },
   { order: 2, name: "Microsoft PL-300 (Power BI Data Analyst)", provider: "Microsoft Learn", cost: "Free (study) · $165 exam", duration: "1–2 months", hireable: false, note: "Power BI is the primary tool in business analytics. Essential before moving into stakeholder-facing roles." },
   { order: 3, name: "IIBA ECBA (Entry Certificate in BA)", provider: "IIBA / Udemy", cost: "~$325 exam", duration: "2–3 months", hireable: true, note: "Hireable checkpoint. Entry-level BA certification. Requirements elicitation, process modeling, stakeholder management. Opens business analyst roles." },
   { order: 4, name: "PMI CAPM or PMP", provider: "PMI / Andrew Ramdayal (Udemy)", cost: "$290 (CAPM) · $405–$675 (PMP)", duration: "3–6 months", hireable: false, note: "Project management credential. PMP is the industry standard. CAPM is the entry path if under 3 years experience. Pairs perfectly with BA skills. Full breakdown in the dedicated Project Management track." },
@@ -18,11 +18,11 @@ const CERT_STACK = [
 ];
 
 const RESOURCES = [
-  { name: "IIBA — BA Body of Knowledge", url: "https://iiba.org/business-analysis-certifications", source: "IIBA" },
+  { name: "IIBA: BA Body of Knowledge", url: "https://iiba.org/business-analysis-certifications", source: "IIBA" },
   { name: "Microsoft PL-300 Free Learning Path", url: "https://learn.microsoft.com/certifications/exams/pl-300", source: "Microsoft Learn" },
-  { name: "PMI — Project Management Institute", url: "https://pmi.org/certifications/project-management-pmp", source: "PMI" },
-  { name: "Andrew Ramdayal — PMP Prep (Udemy)", url: "https://udemy.com", source: "Udemy" },
-  { name: "Lucidchart — Process Mapping (Free tier)", url: "https://lucidchart.com", source: "Lucidchart" },
+  { name: "PMI (Project Management Institute)", url: "https://pmi.org/certifications/project-management-pmp", source: "PMI" },
+  { name: "Andrew Ramdayal: PMP Prep (Udemy)", url: "https://udemy.com", source: "Udemy" },
+  { name: "Lucidchart: Process Mapping (Free tier)", url: "https://lucidchart.com", source: "Lucidchart" },
 ];
 
 const SALARY = [
@@ -47,7 +47,7 @@ export default function BusinessAnalyticsPage() {
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 24 }}>
               Business<br /><em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Analytics.</em>
             </h1>
-            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Requirements gathering, stakeholder management, process mapping. For analysts who want to drive strategy — not just report on it. PMP and CBAP aligned.</p>
+            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>Requirements gathering, stakeholder management, process mapping. For analysts who want to drive strategy, not just report on it. PMP and CBAP aligned.</p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[{ label: "Duration", val: "~5 months" }, { label: "Courses", val: "18" }, { label: "Projects", val: "4" }, { label: "Cert Cost", val: "~$1.1K total" }].map((s) => (
                 <div key={s.label} style={{ borderLeft: "2px solid var(--accent)", paddingLeft: 16 }}>

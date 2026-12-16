@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Custom-built systems for businesses running real workflows — not another template. Full source code, 5 years of support. Simpler Wix annual plans also available.",
+  description: "Custom-built systems for businesses running real workflows, not another template. Full source code, 5 years of support. Simpler Wix annual plans also available.",
 };
 
 const WIX_TIERS = [
@@ -44,7 +44,7 @@ const WIX_TIERS = [
     highlight: true,
     deposit: "$625 deposit",
     depositNote: "25% upfront · remaining balance invoiced monthly over the contract term",
-    tagline: "Everything in Starter — extended to two years under the Techturi umbrella.",
+    tagline: "Everything in Starter, extended to two years under the Techturi umbrella.",
     features: [
       "Up to 15 pages, fully custom",
       "Wix hosting included for 2 years",
@@ -72,7 +72,7 @@ const WIX_TIERS = [
     highlight: false,
     deposit: "$850 deposit",
     depositNote: "25% upfront · remaining balance invoiced monthly over the contract term",
-    tagline: "Three years of full service — plus a custom iOS or Android app included.",
+    tagline: "Three years of full service, plus a custom iOS or Android app included.",
     features: [
       "Unlimited pages",
       "Wix hosting included for 3 years",
@@ -131,7 +131,7 @@ const ADDONS = [
 ];
 
 const EXTRA_ADDONS = [
-  { name: "Wix Store & Product Catalog", price: "Included", desc: "Included with every Wix annual plan — store setup, product catalog, and payment gateway at no extra cost", highlight: true },
+  { name: "Wix Store & Product Catalog", price: "Included", desc: "Included with every Wix annual plan: store setup, product catalog, and payment gateway at no extra cost", highlight: true },
   { name: "Logo & Brand Kit", price: "$100", desc: "One-time. Logo, colors, fonts, brand guidelines" },
   { name: "Google Workspace Email", price: "+$150/yr", desc: "Managed name@yourdomain.com for your team" },
   { name: "Rush Build", price: "+$500", desc: "Site live within 5 business days" },
@@ -155,7 +155,7 @@ export default function ServicesPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>businesses that outgrew templates.</em>
             </h1>
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 580, lineHeight: 1.5 }}>
-              Full custom builds — Next.js, React, whatever the workflow actually needs — for businesses where a page builder can't keep up. You own the source code outright, with five years of support included. Need something simpler and faster to launch? Annual Wix plans are available too.
+              Full custom builds (Next.js, React, whatever the workflow actually needs) for businesses where a page builder can't keep up. You own the source code outright, with five years of support included. Need something simpler and faster to launch? Annual Wix plans are available too.
             </p>
           </div>
         </section>
@@ -172,7 +172,7 @@ export default function ServicesPage() {
               </div>
             </div>
             <p style={{ fontSize: 16, color: "var(--dim)", maxWidth: 640, lineHeight: 1.6, marginBottom: 60 }}>
-              Not a template with your logo on it — a real system built around how your business actually operates: custom integrations, internal tools, workflows that save hours, not just a page that looks nice. This is the default for anything beyond a simple brochure site.
+              Not a template with your logo on it. A real system built around how your business actually operates: custom integrations, internal tools, workflows that save hours, not just a page that looks nice. This is the default for anything beyond a simple brochure site.
             </p>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }} className="custom-grid">
@@ -191,7 +191,7 @@ export default function ServicesPage() {
                   {[
                     "Next.js, React, or pure HTML/CSS",
                     "Hosted on Vercel or your choice",
-                    "Full source code — it's yours",
+                    "Full source code, yours to keep",
                     "5 years of maintenance included",
                     "Custom integrations available",
                     "FREE iOS app included ✦",
@@ -216,7 +216,7 @@ export default function ServicesPage() {
                 {[
                   { step: "01", title: "Discovery call", desc: "30 minutes to understand your business, goals, and timeline. Free, no obligation." },
                   { step: "02", title: "Proposal + quote", desc: "Detailed scope, tech stack, timeline, and fixed price. No surprise invoices." },
-                  { step: "03", title: "Build & review", desc: "Weekly check-ins. You see progress throughout — not just a final reveal." },
+                  { step: "03", title: "Build & review", desc: "Weekly check-ins. You see progress throughout, not just a final reveal." },
                   { step: "04", title: "Launch + 5yr support", desc: "We deploy, handle DNS, and stay on for 5 years of maintenance. One point of contact." },
                 ].map((s) => (
                   <div key={s.step} style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "24px 28px", display: "flex", gap: 20, alignItems: "flex-start" }}>
@@ -244,7 +244,7 @@ export default function ServicesPage() {
               </div>
             </div>
             <p style={{ fontSize: 16, color: "var(--dim)", maxWidth: 640, lineHeight: 1.6, marginBottom: 60 }}>
-              Just need a clean brochure site live fast, with hosting and support handled for you? This is the lighter-weight path — good for a straightforward presence, not a replacement for a custom build once you need real workflows.
+              Just need a clean brochure site live fast, with hosting and support handled for you? This is the lighter-weight path, good for a straightforward presence, not a replacement for a custom build once you need real workflows.
             </p>
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20 }} className="tiers-grid">
@@ -392,7 +392,7 @@ export default function ServicesPage() {
               <em style={{ fontStyle: "italic", color: "var(--accent)", fontWeight: 300 }}>path is right?</em>
             </h2>
             <p style={{ color: "var(--dim)", fontSize: 18, maxWidth: 480, margin: "0 auto 48px" }}>
-              Book a free 15-min call. No pitch — just a conversation about what you actually need.
+              Book a free 15-min call. No pitch, just a conversation about what you actually need.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/book" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>

@@ -24,7 +24,7 @@ const TRACKS = [
         level: "Bridge",
         levelClass: "bridge",
         title: "Business Analytics",
-        desc: "Requirements gathering, stakeholder management, process mapping. For analysts who want to drive strategy — not just report on it.",
+        desc: "Requirements gathering, stakeholder management, process mapping. For analysts who want to drive strategy, not just report on it.",
         courses: 18,
         projects: 4,
         duration: "~5mo",
@@ -35,7 +35,7 @@ const TRACKS = [
         level: "Advanced",
         levelClass: "advanced",
         title: "Data Science",
-        desc: "Statistics, ML, Python notebooks, model deployment. The deeper path — for people who want to build models, not just query them.",
+        desc: "Statistics, ML, Python notebooks, model deployment. The deeper path, for people who want to build models, not just query them.",
         courses: 31,
         projects: 7,
         duration: "~9mo",
@@ -106,7 +106,7 @@ const TRACKS = [
         level: "Advanced",
         levelClass: "advanced",
         title: "Data Architecture",
-        desc: "Cloud data platforms, data warehousing, OCI Data Management, pipeline design. For engineers who want to own the full data stack — not just query it.",
+        desc: "Cloud data platforms, data warehousing, OCI Data Management, pipeline design. For engineers who want to own the full data stack, not just query it.",
         courses: 22,
         projects: 4,
         duration: "~6mo",
@@ -172,7 +172,7 @@ export default function HomePage() {
               gap: 12,
             }}>
               <span style={{ width: 24, height: 1, background: "var(--accent)", display: "inline-block" }} />
-              Houston, TX — Est. 2020
+              Houston, TX · Est. 2020
             </div>
 
             <h1 style={{
@@ -191,7 +191,7 @@ export default function HomePage() {
             </h1>
 
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 620, marginBottom: 60, lineHeight: 1.5 }}>
-              Techturi is two things. A free library of curated roadmaps for breaking into data and cyber —
+              Techturi is two things. A free library of curated roadmaps for breaking into data and cyber,
               and a web studio building websites that outlast trends, with five years of maintenance baked in.
             </p>
 
@@ -206,7 +206,7 @@ export default function HomePage() {
                 },
                 {
                   num: "02", audience: "FOR BUSINESSES",
-                  title: "Websites that ", titleEm: "last", titleEnd: " — subscription or permanent.",
+                  title: "Websites that ", titleEm: "last", titleEnd: ", subscription or permanent.",
                   desc: "Yearly subscriptions from $1,500. Custom HTML/React builds when you need the real thing. Every project: 5 years of maintenance, included.",
                   cta: "See services →", href: "/services",
                 },
@@ -437,7 +437,7 @@ export default function HomePage() {
               {[
                 { icon: "[ ◆ ]", name: "Claude Code", tag: "AI CODING AGENT", desc: "Anthropic's CLI agent. Writes, edits, and debugs entire codebases through conversation.", url: "https://claude.ai", badge: null },
                 { icon: "[ ↗ ]", name: "Cursor", tag: "AI CODE EDITOR", desc: "VS Code with GPT-4 built in. Autocompletes entire functions, explains code inline, refactors on command. The new standard for engineers.", url: "https://cursor.sh", badge: null },
-                { icon: "[ $ ]", name: "Gemini CLI", tag: "GOOGLE AI TERMINAL", desc: "Google's AI assistant in your terminal. Connects to your local files, Google Drive, and web — free with a Google account.", url: "https://gemini.google.com", badge: "FREE" },
+                { icon: "[ $ ]", name: "Gemini CLI", tag: "GOOGLE AI TERMINAL", desc: "Google's AI assistant in your terminal. Connects to your local files, Google Drive, and web. Free with a Google account.", url: "https://gemini.google.com", badge: "FREE" },
               ].map((t) => (
                 <a key={t.name} href={t.url} target="_blank" rel="noopener noreferrer" style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "32px 28px", textDecoration: "none", display: "block", position: "relative", transition: "border-color 0.2s, transform 0.2s" }} className="tool-card">
                   {t.badge && <div style={{ position: "absolute", top: -11, right: 16, background: t.badge === "FREE" ? "transparent" : "var(--accent)", color: t.badge === "FREE" ? "var(--accent)" : "var(--background)", border: t.badge === "FREE" ? "1px solid var(--accent)" : "none", fontFamily: "var(--font-jetbrains),monospace", fontSize: 10, fontWeight: 700, padding: "3px 10px", borderRadius: 2, letterSpacing: "0.12em" }}>{t.badge}</div>}
@@ -452,7 +452,7 @@ export default function HomePage() {
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20 }} className="tools-grid">
               {[
                 { icon: "[ ✦ ]", name: "OpenAI Codex / ChatGPT", tag: "GENERAL AI ASSISTANT", desc: "Explain code, write boilerplate, debug errors, draft documentation. The most widely used AI tool in tech today.", url: "https://chatgpt.com", badge: null },
-                { icon: "[ ⟡ ]", name: "MCP Servers", tag: "AI AGENT PROTOCOL", desc: "Model Context Protocol — how AI agents connect to your tools, databases, and APIs. The backbone of modern agentic AI. Covered in the GenAI track.", url: "https://modelcontextprotocol.io", badge: "CORE STANDARD" },
+                { icon: "[ ⟡ ]", name: "MCP Servers", tag: "AI AGENT PROTOCOL", desc: "Model Context Protocol: how AI agents connect to your tools, databases, and APIs. The backbone of modern agentic AI. Covered in the GenAI track.", url: "https://modelcontextprotocol.io", badge: "CORE STANDARD" },
                 { icon: "[ ▲ ]", name: "Vercel v0", tag: "AI UI GENERATOR", desc: "Describe a UI, get production-ready React code. Built on shadcn/ui. Goes from idea to deployed component in minutes.", url: "https://v0.dev", badge: null },
               ].map((t) => (
                 <a key={t.name} href={t.url} target="_blank" rel="noopener noreferrer" style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "32px 28px", textDecoration: "none", display: "block", position: "relative", transition: "border-color 0.2s, transform 0.2s" }} className="tool-card">
@@ -495,7 +495,7 @@ export default function HomePage() {
                   Wix Studio Sites
                 </h3>
                 <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
-                  Fast to launch. Easy to maintain. Billed yearly — hosting included.
+                  Fast to launch. Easy to maintain. Billed yearly, hosting included.
                 </p>
 
                 <div style={{ display: "flex", gap: 12, marginBottom: 32, flexWrap: "wrap" }}>
@@ -560,7 +560,7 @@ export default function HomePage() {
                   {[
                     "Next.js, React, or pure HTML",
                     "Hosted on Vercel or your choice",
-                    "Full source code — it's yours",
+                    "Full source code, yours to keep",
                     "5 years of maintenance included",
                     "FREE iOS app included ✦",
                     "Android app available as add-on",

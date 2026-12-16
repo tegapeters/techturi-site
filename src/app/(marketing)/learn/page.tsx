@@ -225,7 +225,7 @@ const FAMILIES = [
         level: "Bridge",
         levelClass: "bridge",
         title: "Project Management",
-        desc: "Scope, schedule, risk, and delivery — the skill set every engineering and data team runs on. CAPM through PMP and PRINCE2, plus the emerging AI Program Manager credential for teams shipping ML/GenAI products.",
+        desc: "Scope, schedule, risk, and delivery: the skill set every engineering and data team runs on. CAPM through PMP and PRINCE2, plus the emerging AI Program Manager credential for teams shipping ML/GenAI products.",
         salaryRange: "$65K – $150K+",
         salaryNote: "Entry → Senior · PMI, Glassdoor, Payscale",
         topCert: "PMP",
@@ -277,7 +277,7 @@ export default function LearnPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>actually gets you hired.</em>
             </h1>
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 620, lineHeight: 1.5, marginBottom: 40 }}>
-              No single cert gets you a job in 2026. Every track shows you the full sequence — in order — with honest salary ranges from multiple sources and the exact point you become hireable.
+              No single cert gets you a job in 2026. Every track shows you the full sequence, in order, with honest salary ranges from multiple sources and the exact point you become hireable.
             </p>
 
             {/* Disclaimer strip */}
@@ -444,7 +444,7 @@ export default function LearnPage() {
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20 }} className="tools-grid-learn">
               {[
                 { name: "OpenAI Codex / ChatGPT", tag: "GENERAL AI ASSISTANT", desc: "Explain code, write boilerplate, debug errors, draft documentation. The most widely used AI tool in tech today.", url: "https://chatgpt.com", badge: null },
-                { name: "MCP Servers", tag: "AI AGENT PROTOCOL", desc: "Model Context Protocol — how AI agents connect to tools, databases, and APIs. Covered in the Generative AI track.", url: "https://modelcontextprotocol.io", badge: "CORE STANDARD" },
+                { name: "MCP Servers", tag: "AI AGENT PROTOCOL", desc: "Model Context Protocol: how AI agents connect to tools, databases, and APIs. Covered in the Generative AI track.", url: "https://modelcontextprotocol.io", badge: "CORE STANDARD" },
                 { name: "Vercel v0", tag: "AI UI GENERATOR", desc: "Describe a UI, get production-ready React code. Goes from idea to deployed component in minutes.", url: "https://v0.dev", badge: null },
               ].map((t) => (
                 <a key={t.name} href={t.url} target="_blank" rel="noopener noreferrer" style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "28px 24px", textDecoration: "none", display: "block", position: "relative", transition: "border-color 0.2s, transform 0.2s" }} className="tool-card-learn">

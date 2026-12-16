@@ -21,16 +21,16 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Techturi — Learn. Build. Launch.",
+    default: "Techturi | Learn. Build. Launch.",
     template: "%s | Techturi",
   },
   description:
     "Free tech learning roadmaps and custom website development. Break into tech or get a website built to last.",
   metadataBase: new URL("https://techturi.org"),
   openGraph: {
-    title: "Techturi — Learn. Build. Launch.",
+    title: "Techturi | Learn. Build. Launch.",
     description:
-      "Free tech roadmaps for data, security & AI — plus custom websites and iOS apps built to last. Based in Houston, TX.",
+      "Free tech roadmaps for data, security & AI, plus custom websites and iOS apps built to last. Based in Houston, TX.",
     url: "https://techturi.org",
     siteName: "Techturi",
     locale: "en_US",
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Techturi — Learn. Build. Launch.",
+    title: "Techturi | Learn. Build. Launch.",
     description:
-      "Free tech roadmaps for data, security & AI — plus custom websites and iOS apps built to last.",
+      "Free tech roadmaps for data, security & AI, plus custom websites and iOS apps built to last.",
   },
   keywords: [
     "tech education", "data analytics", "cybersecurity", "generative AI",

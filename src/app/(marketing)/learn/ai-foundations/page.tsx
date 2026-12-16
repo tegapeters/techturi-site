@@ -18,10 +18,10 @@ const CERT_STACK = [
 
 const RESOURCES = [
   { name: "Google ML Crash Course (Free)", url: "https://developers.google.com/machine-learning/crash-course", source: "Google Developers" },
-  { name: "Oracle MyLearn — OCI AI Foundations", url: "https://mylearn.oracle.com", source: "Oracle" },
-  { name: "Fast.ai — Practical Deep Learning", url: "https://fast.ai", source: "Fast.ai" },
+  { name: "Oracle MyLearn: OCI AI Foundations", url: "https://mylearn.oracle.com", source: "Oracle" },
+  { name: "Fast.ai: Practical Deep Learning", url: "https://fast.ai", source: "Fast.ai" },
   { name: "Kaggle ML Courses (Free)", url: "https://kaggle.com/learn", source: "Kaggle" },
-  { name: "3Blue1Brown — Neural Networks", url: "https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", source: "YouTube" },
+  { name: "3Blue1Brown: Neural Networks", url: "https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", source: "YouTube" },
 ];
 
 const SALARY = [
@@ -46,7 +46,7 @@ export default function AIFoundationsPage() {
             <h1 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: "clamp(48px,7vw,96px)", fontWeight: 400, lineHeight: 0.95, letterSpacing: "-0.04em", marginBottom: 24 }}>
               AI<br /><em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Foundations.</em>
             </h1>
-            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 16 }}>Core AI/ML concepts, terminology, and real-world applications. The right starting point before any specialization — whether you&apos;re heading into GenAI, data science, or AI product roles.</p>
+            <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 16 }}>Core AI/ML concepts, terminology, and real-world applications. The right starting point before any specialization, whether you&apos;re heading into GenAI, data science, or AI product roles.</p>
             <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dimmer)", marginBottom: 40, padding: "12px 16px", background: "var(--surface)", borderRadius: 4, border: "1px solid var(--border)", display: "inline-block" }}>
               ⚠ Foundation-only certs pay $52K–$75K. Stack with Generative AI or Data Science for significantly higher earning potential.
             </div>
@@ -98,7 +98,7 @@ export default function AIFoundationsPage() {
                 </div>
               ))}
             </div>
-            <p style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dimmer)", marginTop: 20 }}>Aggregated from Indeed, LinkedIn, Glassdoor, Payscale, ZipRecruiter. Foundation certs alone won&apos;t maximize earnings — continue to Generative AI or Data Science track.</p>
+            <p style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dimmer)", marginTop: 20 }}>Aggregated from Indeed, LinkedIn, Glassdoor, Payscale, ZipRecruiter. Foundation certs alone won&apos;t maximize earnings. Continue to the Generative AI or Data Science track.</p>
           </div>
         </section>
 

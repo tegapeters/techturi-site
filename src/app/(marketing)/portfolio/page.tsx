@@ -4,8 +4,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Techturi",
-  description: "Python data pipelines, AI systems, and client builds by Tega Eshareturi — data engineer and AI workflow designer at Oracle.",
+  title: "Portfolio | Techturi",
+  description: "Python data pipelines, AI systems, and client builds by Tega Eshareturi, data engineer and AI workflow designer at Oracle.",
 };
 
 const PROJECTS = [
@@ -91,7 +91,7 @@ export default function PortfolioPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>work.</em>
             </h1>
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 560, lineHeight: 1.6 }}>
-              Python data pipelines, AI workflow systems, and client builds. All shipped and in production — not concept mockups.
+              Python data pipelines, AI workflow systems, and client builds. All shipped and in production, not concept mockups.
             </p>
           </div>
         </section>

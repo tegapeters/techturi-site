@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact — Techturi",
+  title: "Contact | Techturi",
   description: "Get in touch with Techturi. Email, GitHub, or book a call directly.",
 };
 
@@ -28,7 +28,7 @@ const PATHS = [
   {
     icon: "[ 03 ]",
     title: "Email directly",
-    desc: "techturi.org@gmail.com — I respond within 48 hours on business days.",
+    desc: "techturi.org@gmail.com. I respond within 48 hours on business days.",
     cta: "Send email →",
     href: "mailto:techturi.org@gmail.com",
     primary: false,
@@ -44,7 +44,7 @@ const PATHS = [
   {
     icon: "[ 05 ]",
     title: "LinkedIn",
-    desc: "Career background, certifications, and experience — connect or just look around.",
+    desc: "Career background, certifications, and experience. Connect or just look around.",
     cta: "View profile →",
     href: "https://www.linkedin.com/in/tega-p-eshareturi-014002142/",
     primary: false,
@@ -69,7 +69,7 @@ export default function ContactPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>connect.</em>
             </h1>
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 520, lineHeight: 1.6 }}>
-              Pick the path that fits. A call, a form, or a direct email — all lead to the same place.
+              Pick the path that fits. A call, a form, or a direct email: all lead to the same place.
             </p>
           </div>
         </section>

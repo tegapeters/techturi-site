@@ -39,7 +39,7 @@ export default function IntakePage() {
       `Email: ${form.email}`,
       `Business: ${form.business}`,
       `Phone: ${form.phone}`,
-      `Project type: ${form.projectType}${form.subscriptionTier ? ` — ${form.subscriptionTier}` : ""}`,
+      `Project type: ${form.projectType}${form.subscriptionTier ? ` · ${form.subscriptionTier}` : ""}`,
       `Current site: ${form.currentSite || "None"}`,
       `Budget: ${form.budget}`,
       `Timeline: ${form.timeline}`,
@@ -48,7 +48,7 @@ export default function IntakePage() {
     ];
 
     const body = encodeURIComponent(lines.join("\n\n"));
-    const subject = encodeURIComponent(`Project Intake — ${form.business || form.name}`);
+    const subject = encodeURIComponent(`Project Intake: ${form.business || form.name}`);
     window.location.href = `mailto:techturi.org@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
@@ -183,9 +183,9 @@ export default function IntakePage() {
                       <label style={labelStyle}>Which tier are you considering?</label>
                       <select style={{ ...inputStyle, cursor: "pointer" }} value={form.subscriptionTier} onChange={set("subscriptionTier")}>
                         <option value="">Not sure yet</option>
-                        <option value="starter">Starter — $1,500/yr</option>
-                        <option value="growth">Growth — $2,500/2yr</option>
-                        <option value="pro">Pro — $3,400/3yr</option>
+                        <option value="starter">Starter · $1,500/yr</option>
+                        <option value="growth">Growth · $2,500/2yr</option>
+                        <option value="pro">Pro · $3,400/3yr</option>
                       </select>
                     </div>
                   )}
@@ -215,7 +215,7 @@ export default function IntakePage() {
                         <option value="asap">ASAP (within 2 weeks)</option>
                         <option value="1month">Within 1 month</option>
                         <option value="1-3months">1 – 3 months</option>
-                        <option value="flexible">No rush — flexible</option>
+                        <option value="flexible">No rush, flexible</option>
                       </select>
                     </div>
                   </div>

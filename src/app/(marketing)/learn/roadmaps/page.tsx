@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Roadmaps — Techturi",
+  title: "Roadmaps | Techturi",
   description: "Printable and visual career roadmaps for data analytics, cybersecurity, generative AI, and more. Free to download.",
 };
 
@@ -137,7 +137,7 @@ export default function RoadmapsPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Roadmaps.</em>
             </h1>
             <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 560, lineHeight: 1.7 }}>
-              Every track at a glance — cert order, hireable checkpoint, salary range, and time to job-ready. Use this page as your reference.
+              Every track at a glance: cert order, hireable checkpoint, salary range, and time to job-ready. Use this page as your reference.
             </p>
           </div>
         </section>

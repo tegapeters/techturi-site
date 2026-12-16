@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 const CERT_STACK = [
   { order: 1, name: "Google Data Analytics Certificate", provider: "Coursera / Google", cost: "Free (audit) or ~$49/mo", duration: "~6 months", hireable: false, note: "Foundation. Gets you SQL, spreadsheets, Tableau basics, and R intro." },
-  { order: 2, name: "SQL for Data Analysis", provider: "Mode / W3Schools / Khan Academy", cost: "Free", duration: "2–4 weeks", hireable: false, note: "Supplement. Practice real queries on Mode Analytics — it's what hiring managers actually test." },
+  { order: 2, name: "SQL for Data Analysis", provider: "Mode / W3Schools / Khan Academy", cost: "Free", duration: "2–4 weeks", hireable: false, note: "Supplement. Practice real queries on Mode Analytics. It's what hiring managers actually test." },
   { order: 3, name: "Tableau Desktop Specialist", provider: "Tableau / Salesforce", cost: "$250", duration: "1–2 months", hireable: false, note: "Validates your Tableau skills. Most analyst roles list Tableau as required." },
   { order: 4, name: "Microsoft PL-300 (Power BI Analyst)", provider: "Microsoft Learn", cost: "$165 exam · prep free", duration: "1–2 months", hireable: true, note: "Hireable checkpoint. Power BI + DAX is the corporate standard. This cert + 2 projects = job-ready." },
   { order: 5, name: "2 Portfolio Projects", provider: "Personal / GitHub", cost: "Free", duration: "1 month", hireable: false, note: "End-to-end: raw data → cleaned dataset → dashboard → insight writeup. Public on GitHub." },
@@ -53,7 +53,7 @@ export default function DataAnalyticsPage() {
               <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Analytics.</em>
             </h1>
             <p style={{ fontSize: 18, color: "var(--dim)", maxWidth: 580, lineHeight: 1.7, marginBottom: 40 }}>
-              From zero SQL to dashboard-shipping professional. Built on the exact cert stack hiring managers screen for — using entirely free or low-cost resources.
+              From zero SQL to dashboard-shipping professional. Built on the exact cert stack hiring managers screen for, using entirely free or low-cost resources.
             </p>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[
