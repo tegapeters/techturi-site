@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About | Techturi",
-  description: "OCI Data Science Professional and AI automation lead at Oracle. 12 certifications across cloud, AI, and operations. Tega Eshareturi builds websites and teaches tech for free.",
+  description: "OCI Data Science Professional and AI automation lead at Oracle. 12 certifications across cloud, AI, and operations. Tega Eshareturi builds custom systems for businesses and teaches tech for free.",
 };
 
 const TIMELINE = [
@@ -13,7 +13,7 @@ const TIMELINE = [
     period: "2026 – Present",
     org: "Techturi",
     role: "Founder",
-    desc: "Building a web studio and free tech education platform. Wix subscriptions, custom React/Next.js builds, and iOS apps. Learn hub with cert roadmaps.",
+    desc: "Building a studio for custom systems and a free tech education platform. Custom React/Next.js builds and iOS apps, Wix subscriptions for simpler needs. Learn hub with cert roadmaps.",
     accent: true,
   },
   {
