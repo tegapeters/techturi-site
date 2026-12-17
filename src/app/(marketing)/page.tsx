@@ -192,7 +192,7 @@ export default function HomePage() {
 
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 620, marginBottom: 60, lineHeight: 1.5 }}>
               Techturi is two things. A free library of curated roadmaps for breaking into data and cyber,
-              and a studio building real systems for businesses that have outgrown templates — with five years of support baked in.
+              and a studio building real systems for businesses that have outgrown templates, with five years of support baked in.
             </p>
 
             {/* Path cards */}
