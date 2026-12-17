@@ -34,13 +34,13 @@ const PROJECTS = [
   {
     id: "03",
     title: "Gia",
-    type: "AI Travel Agent · Personal",
+    type: "AI Travel Agent · Invite-only beta",
     stack: ["Python", "Claude API", "MCP", "React", "Supabase", "Vercel"],
-    desc: "Loyalty-aware travel agent that plans trips leg by leg, watches every flight I care about, and says when to buy, wait, or rebook. Runs as a Claude Code plugin and as a phone app with daily cloud price checks, push alerts, and streaming chat.",
+    desc: "Loyalty-aware travel agent that plans trips leg by leg, shows a tappable price calendar, watches fares daily, and says when to buy, wait, or rebook, with one-tap booking links. Private accounts with a 7-day trial, push alerts and streaming chat; also runs as a Claude Code plugin.",
     status: "LIVE",
     year: "2026",
     featured: false,
-    href: null,
+    href: "https://gia.techturi.org",
   },
   {
     id: "04",
