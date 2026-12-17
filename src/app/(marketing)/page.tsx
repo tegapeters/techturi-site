@@ -192,7 +192,7 @@ export default function HomePage() {
 
             <p style={{ fontSize: 20, color: "var(--dim)", maxWidth: 620, marginBottom: 60, lineHeight: 1.5 }}>
               Techturi is two things. A free library of curated roadmaps for breaking into data and cyber,
-              and a web studio building websites that outlast trends, with five years of maintenance baked in.
+              and a studio building real systems for businesses that have outgrown templates — with five years of support baked in.
             </p>
 
             {/* Path cards */}
@@ -206,8 +206,8 @@ export default function HomePage() {
                 },
                 {
                   num: "02", audience: "FOR BUSINESSES",
-                  title: "Websites that ", titleEm: "last", titleEnd: ", subscription or permanent.",
-                  desc: "Yearly subscriptions from $1,500. Custom HTML/React builds when you need the real thing. Every project: 5 years of maintenance, included.",
+                  title: "Real systems, ", titleEm: "not", titleEnd: " just a website.",
+                  desc: "Custom builds for businesses running real workflows, starting at $4,500. Simpler Wix annual plans available too. Every project: 5 years of support, included.",
                   cta: "See services →", href: "/services",
                 },
               ].map((card) => (
@@ -475,13 +475,13 @@ export default function HomePage() {
                 The <em style={{ fontStyle: "italic", fontWeight: 300, color: "var(--accent)" }}>Studio</em>
               </h2>
               <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 12, color: "var(--dim)", letterSpacing: "0.1em" }}>
-                // 02 PATHS · 5YR MAINTENANCE
+                // CUSTOM SYSTEMS · 5YR SUPPORT
               </div>
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }} className="services-grid">
 
-              {/* Wix Subscriptions */}
+              {/* Custom Builds */}
               <div style={{
                 background: "linear-gradient(135deg, #1A1F0A 0%, #131315 100%)",
                 border: "1px solid var(--accent-dim)",
@@ -489,13 +489,59 @@ export default function HomePage() {
                 padding: "48px 40px",
               }}>
                 <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
-                  ◆ SUBSCRIPTION · MOST POPULAR
+                  ◆ PERMANENT BUILD
+                </div>
+                <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
+                  Custom Builds
+                </h3>
+                <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
+                  Real systems for real workflows. You own the source code outright.
+                </p>
+
+                <div style={{ marginBottom: 32, padding: 24, background: "var(--background)", borderRadius: 4, border: "1px solid var(--border)" }}>
+                  <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 8 }}>
+                    Starting at
+                  </div>
+                  <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 44, fontWeight: 400, letterSpacing: "-0.02em", color: "var(--foreground)" }}>
+                    $4,500<span style={{ fontSize: 14, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace", marginLeft: 8 }}>+ support</span>
+                  </div>
+                </div>
+
+                <ul style={{ listStyle: "none", marginBottom: 32 }}>
+                  {[
+                    "Next.js, React, or pure HTML",
+                    "Hosted on Vercel or your choice",
+                    "Full source code, yours to keep",
+                    "Custom integrations available",
+                    "5 years of support included",
+                    "FREE iOS app included ✦",
+                    "Android app available as add-on",
+                  ].map((f) => {
+                    const isIos = f.startsWith("FREE iOS");
+                    return (
+                      <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: isIos ? "var(--accent)" : "var(--dim)", display: "flex", alignItems: "center", gap: 12, fontWeight: isIos ? 600 : 400 }}>
+                        <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>{isIos ? "✦" : "→"}</span>
+                        {f}
+                      </li>
+                    );
+                  })}
+                </ul>
+
+                <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>
+                  Request a quote →
+                </Link>
+              </div>
+
+              {/* Wix Subscriptions */}
+              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
+                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
+                  ◇ SIMPLER · FASTER TO LAUNCH
                 </div>
                 <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
                   Wix Studio Sites
                 </h3>
                 <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
-                  Fast to launch. Easy to maintain. Billed yearly, hosting included.
+                  Just need a clean brochure site, live fast. Billed yearly, hosting included.
                 </p>
 
                 <div style={{ display: "flex", gap: 12, marginBottom: 32, flexWrap: "wrap" }}>
@@ -530,53 +576,8 @@ export default function HomePage() {
                   ))}
                 </ul>
 
-                <Link href="/services" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>
+                <Link href="/services" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "transparent", color: "var(--foreground)", border: "1px solid var(--dimmer)", textDecoration: "none" }}>
                   Start subscription →
-                </Link>
-              </div>
-
-              {/* Custom Builds */}
-              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
-                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
-                  ◇ PERMANENT BUILD
-                </div>
-                <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
-                  Custom HTML / React
-                </h3>
-                <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
-                  Own your site forever. Built on real code.
-                </p>
-
-                <div style={{ marginBottom: 32, padding: 24, background: "var(--background)", borderRadius: 4, border: "1px solid var(--border)" }}>
-                  <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 8 }}>
-                    Starting at
-                  </div>
-                  <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 44, fontWeight: 400, letterSpacing: "-0.02em", color: "var(--foreground)" }}>
-                    $4,500<span style={{ fontSize: 14, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace", marginLeft: 8 }}>+ maintenance</span>
-                  </div>
-                </div>
-
-                <ul style={{ listStyle: "none", marginBottom: 32 }}>
-                  {[
-                    "Next.js, React, or pure HTML",
-                    "Hosted on Vercel or your choice",
-                    "Full source code, yours to keep",
-                    "5 years of maintenance included",
-                    "FREE iOS app included ✦",
-                    "Android app available as add-on",
-                  ].map((f) => {
-                    const isIos = f.startsWith("FREE iOS");
-                    return (
-                      <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: isIos ? "var(--accent)" : "var(--dim)", display: "flex", alignItems: "center", gap: 12, fontWeight: isIos ? 600 : 400 }}>
-                        <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>{isIos ? "✦" : "→"}</span>
-                        {f}
-                      </li>
-                    );
-                  })}
-                </ul>
-
-                <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "transparent", color: "var(--foreground)", border: "1px solid var(--dimmer)", textDecoration: "none" }}>
-                  Request a quote →
                 </Link>
               </div>
             </div>
@@ -616,7 +617,7 @@ export default function HomePage() {
               {[
                 { title: "Oracle Uptime Platform", type: "PYTHON DATA ENGINEERING · ENTERPRISE", href: null },
                 { title: "Job Pal", type: "AI JOB INTELLIGENCE ENGINE", href: "https://jobpal.streamlit.app" },
-                { title: "A & J National Housing", type: "GOVERNMENT LODGING · WIX STUDIO", href: "https://www.ajnationalhousing.com" },
+                { title: "Dockt", type: "AI PARALEGAL SAAS · MULTI-TENANT", href: "https://dockt-tegaomegas-projects.vercel.app" },
               ].map((w) => {
                 const Tag = w.href ? "a" : "div";
                 const tagProps = w.href ? { href: w.href, target: "_blank", rel: "noopener noreferrer" } : {};
