@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/learn/generative-ai",
     "/learn/data-architecture",
     "/learn/project-management",
+    "/gia/privacy",
   ];
 
   return routes.map((route) => ({
