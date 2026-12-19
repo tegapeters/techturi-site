@@ -207,7 +207,7 @@ export default function HomePage() {
                 {
                   num: "02", audience: "FOR BUSINESSES",
                   title: "Real systems, ", titleEm: "not", titleEnd: " just a website.",
-                  desc: "Custom builds for businesses running real workflows, starting at $4,500. Simpler Wix annual plans available too. Every project: 5 years of support, included.",
+                  desc: "Custom builds for businesses running real workflows, starting at $4,000. Quick one-time builds from $1,500. Every project: real code you own outright.",
                   cta: "See services →", href: "/services",
                 },
               ].map((card) => (
@@ -481,21 +481,16 @@ export default function HomePage() {
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }} className="services-grid">
 
-              {/* Custom Builds */}
-              <div style={{
-                background: "linear-gradient(135deg, #1A1F0A 0%, #131315 100%)",
-                border: "1px solid var(--accent-dim)",
-                borderRadius: 8,
-                padding: "48px 40px",
-              }}>
+              {/* Quick Build */}
+              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
                 <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
-                  ◆ PERMANENT BUILD
+                  ◇ QUICK BUILD
                 </div>
                 <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
-                  Custom Builds
+                  Fast, one-time build
                 </h3>
                 <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
-                  Real systems for real workflows. You own the source code outright.
+                  A clean, simple site, live in 1 to 2 weeks. Real code, yours to keep.
                 </p>
 
                 <div style={{ marginBottom: 32, padding: 24, background: "var(--background)", borderRadius: 4, border: "1px solid var(--border)" }}>
@@ -503,14 +498,58 @@ export default function HomePage() {
                     Starting at
                   </div>
                   <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 44, fontWeight: 400, letterSpacing: "-0.02em", color: "var(--foreground)" }}>
-                    $4,500<span style={{ fontSize: 14, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace", marginLeft: 8 }}>+ support</span>
+                    $1,500<span style={{ fontSize: 14, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace", marginLeft: 8 }}>one-time</span>
                   </div>
                 </div>
 
                 <ul style={{ listStyle: "none", marginBottom: 32 }}>
                   {[
-                    "Next.js, React, or pure HTML",
+                    "1 to 5 pages, fully custom",
                     "Hosted on Vercel or your choice",
+                    "Full source code, yours to keep",
+                    "1 year of support included",
+                  ].map((f) => (
+                    <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: "var(--dim)", display: "flex", alignItems: "center", gap: 12 }}>
+                      <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>→</span>
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+
+                <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "transparent", color: "var(--foreground)", border: "1px solid var(--dimmer)", textDecoration: "none" }}>
+                  Request a quote →
+                </Link>
+              </div>
+
+              {/* Custom Systems */}
+              <div style={{
+                background: "linear-gradient(135deg, #1A1F0A 0%, #131315 100%)",
+                border: "1px solid var(--accent-dim)",
+                borderRadius: 8,
+                padding: "48px 40px",
+              }}>
+                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
+                  ◆ CUSTOM SYSTEMS
+                </div>
+                <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
+                  Real systems for real workflows
+                </h3>
+                <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
+                  Custom integrations, internal tools, workflows that save hours.
+                </p>
+
+                <div style={{ marginBottom: 32, padding: 24, background: "var(--background)", borderRadius: 4, border: "1px solid var(--border)" }}>
+                  <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 8 }}>
+                    Starting at
+                  </div>
+                  <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 44, fontWeight: 400, letterSpacing: "-0.02em", color: "var(--foreground)" }}>
+                    $4,000<span style={{ fontSize: 14, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace", marginLeft: 8 }}>+ support</span>
+                  </div>
+                </div>
+
+                <ul style={{ listStyle: "none", marginBottom: 32 }}>
+                  {[
+                    "Next.js, React, whatever the workflow needs",
                     "Full source code, yours to keep",
                     "Custom integrations available",
                     "5 years of support included",
@@ -529,55 +568,6 @@ export default function HomePage() {
 
                 <Link href="/intake" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "var(--accent)", color: "var(--background)", fontWeight: 600, textDecoration: "none" }}>
                   Request a quote →
-                </Link>
-              </div>
-
-              {/* Wix Subscriptions */}
-              <div style={{ background: "var(--surface)", border: "1px solid var(--border)", borderRadius: 8, padding: "48px 40px" }}>
-                <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--accent)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 24 }}>
-                  ◇ SIMPLER · FASTER TO LAUNCH
-                </div>
-                <h3 style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 36, fontWeight: 400, letterSpacing: "-0.02em", marginBottom: 12, color: "var(--foreground)" }}>
-                  Wix Studio Sites
-                </h3>
-                <p style={{ color: "var(--dim)", fontSize: 15, marginBottom: 32 }}>
-                  Just need a clean brochure site, live fast. Billed yearly, hosting included.
-                </p>
-
-                <div style={{ display: "flex", gap: 12, marginBottom: 32, flexWrap: "wrap" }}>
-                  {[
-                    { name: "Starter", price: "$1,500", period: "/yr" },
-                    { name: "Growth",  price: "$2,500", period: "/2yr" },
-                    { name: "Pro",     price: "$3,400", period: "/3yr" },
-                  ].map((tier) => (
-                    <div key={tier.name} style={{ flex: 1, minWidth: 100, background: "var(--background)", padding: 16, borderRadius: 4, border: "1px solid var(--border)", textAlign: "center" }}>
-                      <div style={{ fontFamily: "var(--font-jetbrains),monospace", fontSize: 10, color: "var(--dim)", letterSpacing: "0.15em", textTransform: "uppercase", marginBottom: 8 }}>
-                        {tier.name}
-                      </div>
-                      <div style={{ fontFamily: "var(--font-fraunces),serif", fontSize: 22, fontWeight: 500, color: "var(--foreground)" }}>
-                        {tier.price}<span style={{ fontSize: 12, color: "var(--dim)", fontFamily: "var(--font-jetbrains),monospace" }}>{tier.period}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <ul style={{ listStyle: "none", marginBottom: 32 }}>
-                  {[
-                    "Up to 15 pages, fully custom",
-                    "Wix hosting included for full term",
-                    "Monthly content updates included",
-                    "SEO + analytics baked in",
-                    "Email support throughout",
-                  ].map((f) => (
-                    <li key={f} style={{ padding: "10px 0", borderBottom: "1px solid var(--border)", fontSize: 14, color: "var(--dim)", display: "flex", alignItems: "center", gap: 12 }}>
-                      <span style={{ color: "var(--accent)", fontFamily: "var(--font-jetbrains),monospace" }}>→</span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-
-                <Link href="/services" style={{ display: "inline-block", fontFamily: "var(--font-jetbrains),monospace", fontSize: 13, padding: "14px 28px", borderRadius: 4, background: "transparent", color: "var(--foreground)", border: "1px solid var(--dimmer)", textDecoration: "none" }}>
-                  Start subscription →
                 </Link>
               </div>
             </div>

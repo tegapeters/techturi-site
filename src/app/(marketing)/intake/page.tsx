@@ -10,7 +10,6 @@ type FormData = {
   business: string;
   phone: string;
   projectType: string;
-  subscriptionTier: string;
   currentSite: string;
   budget: string;
   timeline: string;
@@ -20,7 +19,7 @@ type FormData = {
 
 const EMPTY: FormData = {
   name: "", email: "", business: "", phone: "",
-  projectType: "", subscriptionTier: "", currentSite: "",
+  projectType: "", currentSite: "",
   budget: "", timeline: "", description: "", source: "",
 };
 
@@ -39,7 +38,7 @@ export default function IntakePage() {
       `Email: ${form.email}`,
       `Business: ${form.business}`,
       `Phone: ${form.phone}`,
-      `Project type: ${form.projectType}${form.subscriptionTier ? ` · ${form.subscriptionTier}` : ""}`,
+      `Project type: ${form.projectType}`,
       `Current site: ${form.currentSite || "None"}`,
       `Budget: ${form.budget}`,
       `Timeline: ${form.timeline}`,
@@ -168,8 +167,8 @@ export default function IntakePage() {
                     <label style={labelStyle}>What are you looking for? *</label>
                     <select required style={{ ...inputStyle, cursor: "pointer" }} value={form.projectType} onChange={set("projectType")}>
                       <option value="">Select one…</option>
-                      <option value="wix-subscription">Wix Subscription (yearly)</option>
-                      <option value="custom-build">Custom Build (HTML / React / Next.js)</option>
+                      <option value="quick-build">Quick Build (simple site, one-time)</option>
+                      <option value="custom-build">Custom Systems (HTML / React / Next.js)</option>
                       <option value="ios-app">iOS App</option>
                       <option value="bundle">Website + iOS App bundle</option>
                       <option value="redesign">Existing site redesign / fixes</option>
@@ -177,18 +176,6 @@ export default function IntakePage() {
                       <option value="other">Other</option>
                     </select>
                   </div>
-
-                  {form.projectType === "wix-subscription" && (
-                    <div style={fieldStyle}>
-                      <label style={labelStyle}>Which tier are you considering?</label>
-                      <select style={{ ...inputStyle, cursor: "pointer" }} value={form.subscriptionTier} onChange={set("subscriptionTier")}>
-                        <option value="">Not sure yet</option>
-                        <option value="starter">Starter · $1,500/yr</option>
-                        <option value="growth">Growth · $2,500/2yr</option>
-                        <option value="pro">Pro · $3,400/3yr</option>
-                      </select>
-                    </div>
-                  )}
 
                   <div style={fieldStyle}>
                     <label style={labelStyle}>Current website (if any)</label>

@@ -13,7 +13,7 @@ const TIMELINE = [
     period: "2026 – Present",
     org: "Techturi",
     role: "Founder",
-    desc: "Building a studio for custom systems and a free tech education platform. Custom React/Next.js builds and iOS apps, Wix subscriptions for simpler needs. Learn hub with cert roadmaps.",
+    desc: "Building a studio for custom systems and a free tech education platform. Custom React/Next.js builds and iOS apps, every project owned outright. Learn hub with cert roadmaps.",
     accent: true,
   },
   {

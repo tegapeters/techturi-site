@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "tech education", "data analytics", "cybersecurity", "generative AI",
-    "web development Houston", "custom website", "Wix studio", "iOS app development",
+    "web development Houston", "custom website", "custom software", "iOS app development",
     "free tech courses", "cert roadmap",
   ],
   verification: {

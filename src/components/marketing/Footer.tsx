@@ -50,8 +50,8 @@ export default function Footer() {
             <ul style={{ listStyle: "none" }}>
               {[
                 { href: "/services", label: "All Services" },
-                { href: "/services", label: "Wix Subscriptions" },
-                { href: "/services", label: "Custom Builds" },
+                { href: "/services", label: "Quick Build" },
+                { href: "/services", label: "Custom Systems" },
                 { href: "/portfolio", label: "Portfolio" },
               ].map((l) => (
                 <li key={l.label} style={{ marginBottom: 12 }}>

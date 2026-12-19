@@ -28,7 +28,7 @@ const WHAT_TO_EXPECT = [
 
 const GOOD_FOR = [
   "You need a website but don't know where to start",
-  "You want to understand the difference between a Wix sub and a custom build",
+  "You want to understand the difference between a Quick Build and a full Custom System",
   "You have an existing site that needs a redesign or fixes",
   "You want an iOS app built alongside your site",
   "You're not sure if your budget is realistic",
