@@ -14,7 +14,7 @@ const PROJECTS = [
     title: "Eshie",
     type: "AI Operations Assistant · Law Firm",
     stack: ["Python", "FastAPI", "React", "Claude API", "PostgreSQL", "Microsoft Teams", "Google OAuth"],
-    desc: "AI assistant running in production at a personal-injury law firm. It pulls cases, documents, client texts and calls from five tools into one store, leads every morning brief with statute-of-limitations deadlines, reads court scheduling orders onto a shared calendar, and only writes back to firm systems after a person approves.",
+    desc: "AI assistant running in production at a personal-injury law firm. It pulls cases, documents, client texts and calls from five tools into one store, reads court scheduling orders (scans included) onto a shared calendar, turns medical records into treatment chronologies, keeps a running profile of 350+ clients, flags slipping cases in each morning brief, and only writes back to firm systems after a person approves.",
     status: "LIVE",
     year: "2026",
     featured: true,
@@ -23,10 +23,10 @@ const PROJECTS = [
   {
     id: "02",
     title: "Caseward",
-    type: "AI Paralegal SaaS · Multi-tenant",
-    stack: ["Python", "FastAPI", "React", "Claude API", "PostgreSQL", "Dropbox OAuth"],
-    desc: "Eshie rebuilt for many firms. It reads every new court filing the moment it lands, tells a signed order from an unsigned draft, and pushes real deadlines to the firm's calendar, catching missed-trial-date risk no one person can watch across hundreds of open cases. Try the live extraction demo, no signup required.",
-    status: "DEMO",
+    type: "AI Case Management · Multi-tenant SaaS",
+    stack: ["Python", "FastAPI", "React", "TypeScript", "Claude API", "PostgreSQL", "Twilio", "Square"],
+    desc: "A case management system for personal-injury firms, built so the software does the reading and bookkeeping: the firm's own intake forms, a case workspace, encrypted documents, AI medical chronologies and demand letter drafts, settlement statements, client texting and a client portal, and one-click migration from legacy systems. Two-factor sign-in and a full audit log; invite-only beta.",
+    status: "BETA",
     year: "2026",
     featured: false,
     href: "https://getcaseward.com",
@@ -69,7 +69,7 @@ const PROJECTS = [
 const statusColor = (s: string) => {
   if (s === "LIVE") return { color: "var(--accent)", border: "1px solid rgba(212,255,58,0.3)", background: "rgba(212,255,58,0.1)" };
   if (s === "DEPLOYED") return { color: "var(--accent-dim)", border: "1px solid rgba(168,204,46,0.3)", background: "rgba(168,204,46,0.08)" };
-  if (s === "IN DEV" || s === "DEMO") return { color: "#6B9FFF", border: "1px solid rgba(107,159,255,0.3)", background: "rgba(107,159,255,0.08)" };
+  if (s === "IN DEV" || s === "DEMO" || s === "BETA") return { color: "#6B9FFF", border: "1px solid rgba(107,159,255,0.3)", background: "rgba(107,159,255,0.08)" };
   return { color: "var(--dim)", border: "1px solid var(--border)", background: "transparent" };
 };
 
